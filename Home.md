@@ -4,4 +4,4 @@ To prevent any confusion, while still fighting the Accord, we can use this wiki 
 ## Guides
 
 - [A great video guide](https://www.youtube.com/watch?v=lsE52JAJBAw) by Nytrouz
-- [A very useful step by step setup guide](https://gist.github.com/rkben/85ad160ff3e5da7f6593534e757c054f) by rkben
+- [A very useful step by step setup guide](https://gist.github.com/rkben/85ad160ff3e5da7f6593534e757c054f) by rkb
